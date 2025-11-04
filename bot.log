@@ -1,0 +1,10 @@
+2025-11-04 17:02:15,880 - INFO - Bot started
+2025-11-04 17:02:39,868 - INFO - New user registered: 722091148 (sweetmullet)
+2025-11-04 17:02:44,887 - INFO - Callback from 722091148: set_lang
+2025-11-04 17:02:47,272 - INFO - Callback from 722091148: lang_en
+2025-11-04 17:02:50,059 - INFO - Callback from 722091148: set_theme
+2025-11-04 17:02:52,379 - INFO - Callback from 722091148: theme_light
+2025-11-04 17:04:29,282 - INFO - Callback from 722091148: menu_settings
+2025-11-04 17:04:29,418 - INFO - New user registered: 8215850707 (testbot_for_loosers_bot)
+2025-11-04 17:04:31,706 - INFO - Callback from 722091148: menu_profile
+2025-11-04 17:04:33,696 - INFO - Callback from 722091148: menu_files
